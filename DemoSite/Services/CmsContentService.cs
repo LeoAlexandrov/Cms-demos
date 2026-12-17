@@ -5,14 +5,12 @@ using System.Threading;
 using System.Threading.Tasks;
 
 using Microsoft.AspNetCore.Authorization;
-using Microsoft.Extensions.Caching.Memory;
+using Microsoft.Extensions.Caching.Hybrid;
 using Microsoft.Extensions.Logging;
 
 using HCms.Content.Repo;
 using HCms.Content.ViewModels;
 using HCms.Dto;
-using Microsoft.Extensions.Caching.Hybrid;
-using System.Runtime.CompilerServices;
 
 
 namespace DemoSite.Services

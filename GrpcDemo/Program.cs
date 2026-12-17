@@ -6,7 +6,6 @@ using System.Linq;
 using Grpc.Core;
 using Grpc.Net.Client;
 
-
 using HCms.Content;
 using HCms.Content.ViewModels;
 
